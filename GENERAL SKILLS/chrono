@@ -1,0 +1,10 @@
+chrono
+
+How to automate tasks to run at intervals on linux servers? Use ssh to connect to this server:
+
+Server: xebec.cylabacademy.net
+Port: 25304
+Username: picoplayer 
+Password: D-IF+V0V0j
+
+FLAG: academy{Sch3DUL7NG_T45K3_L1NUX_9cb6bf86}
