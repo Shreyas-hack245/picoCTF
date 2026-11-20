@@ -1,0 +1,11 @@
+Nothing Up My Sleeve
+
+Let's check that your internet connection is working. This flag is 'in-the-clear', I promise!
+
+Download flag.txt
+
+Hints
+1
+If all you had access to was a shell, you could use wget to download the file at the URL above!
+
+FLAG: academy{c0ngr4ts_0n_y0ur_s4n1ty}
