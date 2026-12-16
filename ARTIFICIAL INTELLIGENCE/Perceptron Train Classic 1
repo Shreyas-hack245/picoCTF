@@ -1,0 +1,9 @@
+Perceptron Train Classic 1
+
+Watch a perceptron learn in real time using the classic update rule: only misclassified points trigger updates, with no weight decay. In this variant you must find 5 successful learning rates (each reaching 100% accuracy) before the flag is revealed. Dial in a rate, trigger a run, and the interface animates each step.
+
+Visit the service in your browser:
+
+http://xebec.cylabacademy.net:34558/
+
+FLAG: academy{perceptron_classic_5rates_432f0bf5}
