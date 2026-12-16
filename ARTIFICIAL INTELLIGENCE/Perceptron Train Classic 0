@@ -1,0 +1,9 @@
+Perceptron Train Classic 0
+
+Watch a perceptron learn in real time using the classic update rule: only misclassified points trigger updates, with no weight decay. This dataset is intentionally gentle, so many learning rates still converge quickly. Dial in a rate, trigger a run, and the interface will animate each step until every point is classified correctly.
+
+Visit the service in your browser:
+
+http://chatelaine.cylabacademy.net:40419/
+
+FLAG: academy{perceptron_classic_mode_02a3669e}
