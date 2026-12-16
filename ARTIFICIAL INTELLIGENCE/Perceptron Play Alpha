@@ -1,0 +1,9 @@
+Perceptron Play Alpha
+
+Play with the weights and bias of a 2D perceptron while watching an ASCII plot update in real time. Tune the parameters so that the decision boundary separates all of the labeled points and you will earn the flag.
+
+Connect with netcat:
+
+$ nc xebec.cylabacademy.net 14662
+
+FLAG: academy{11n34r1y_53p4r4813_70c164db}
