@@ -1,0 +1,12 @@
+Neuron Meet 2D-0
+
+Probe a 2D perceptron over the network. Send it pairs of numbers (x, y) and watch whether the neuron fires or not. Use those 
+responses to figure out the decision boundary, then line up the last eight outputs to read the ASCII for p (01110000) and you'll earn the flag.
+
+Connect with netcat:
+
+$ nc xebec.cylabacademy.net 24105
+
+The input bounds are shown on connect to keep the search small. You cannot submit the same (x, y) pair back-to-back.
+
+FLAG: academy{2d_n3ur0n_m3t_b2870c0e}
