@@ -1,0 +1,7 @@
+WPA-ing Out
+I thought that my password was super-secret, but it turns out that passwords passed over the AIR can be CRACKED, especially if I used the same wireless network password as one in the rockyou.txt credential dump.
+
+Use this 'pcap file
+' and the rockyou wordlist. The flag should be entered in the academy{XXXXXX} format.
+
+FLAG: academy{mickeymouse}
