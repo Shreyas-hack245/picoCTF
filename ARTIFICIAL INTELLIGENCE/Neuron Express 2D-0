@@ -1,0 +1,11 @@
+Neuron Express 2D-0
+
+Probe a 2D perceptron over the network. Send it integer pairs (x, y) and watch whether the neuron fires or not. Use those responses to figure out the underlying integer weights and bias, then submit your guess with the TEST command to earn the flag.
+
+Connect with netcat:
+
+$ nc xebec.cylabacademy.net 47258
+
+The input bounds are shown on connect to keep the search small.
+
+FLAG: academy{n3ur0n_expr_2d_a59ea424}
