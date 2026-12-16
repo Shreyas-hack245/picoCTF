@@ -1,0 +1,9 @@
+Perceptron Play 1D Alpha
+
+Play with the weight and bias of a 1D perceptron on a number line. Adjust the parameters until every labeled point is classified correctly and you will earn the flag.
+
+Connect with netcat:
+
+$ nc chatelaine.cylabacademy.net 24541
+
+FLAG: academy{0n3_d_thr35h0ld_3611b828}
