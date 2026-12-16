@@ -1,0 +1,12 @@
+Neuron Express 0
+
+Probe a 1D perceptron over the network. Send it integers and watch whether the neuron fires or not. Use those responses to figure out the underlying weight and bias,
+then submit your guess with the TEST command to earn the flag.
+
+Connect with netcat:
+
+$ nc chatelaine.cylabacademy.net 38360
+
+The input bounds are shown on connect to keep the search small.
+
+FLAG: academy{n3ur0n_expr_7b1f1ea2}
