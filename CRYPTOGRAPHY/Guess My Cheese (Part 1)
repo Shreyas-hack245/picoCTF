@@ -1,0 +1,7 @@
+Guess My Cheese (Part 1)
+
+Try to decrypt the secret cheese password to prove you're not the imposter!
+
+Connect to the program on our server: nc xebec.cylabacademy.net 14450
+
+FLAG:  academy{ChEeSy4a4c5bb9}
