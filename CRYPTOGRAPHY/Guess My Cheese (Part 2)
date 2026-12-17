@@ -1,0 +1,7 @@
+Guess My Cheese (Part 2)
+
+The imposter was able to fool us last time, so we've strengthened our defenses!
+Here's our list of cheeses.
+Connect to the program on our server: nc chatelaine.cylabacademy.net 14132
+
+FLAG: academy{cHeEsYf43fe6b8}
