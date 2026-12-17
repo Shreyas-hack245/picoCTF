@@ -1,0 +1,5 @@
+GDB baby step 4
+
+main calls a function that multiplies eax by a constant. The flag for this challenge is that constant in decimal base. If the constant you find is 0x1000, the flag will be academy{4096}.
+
+FLAG: academy{12905}
