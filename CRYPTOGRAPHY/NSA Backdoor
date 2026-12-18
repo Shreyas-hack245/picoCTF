@@ -1,0 +1,8 @@
+NSA Backdoor
+
+I heard someone has been sneakily installing backdoors in open-source implementations of Diffie-Hellman... I wonder who it could be... ;)
+
+gen.py
+output.txt
+
+FLAG: academy{b3w4r3_0f_c0mp0s1t3_m0dul1_975c2a44}
