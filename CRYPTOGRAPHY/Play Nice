@@ -1,0 +1,7 @@
+Play Nice
+
+Not all ancient ciphers were so bad... The flag is not in standard format.
+
+nc chatelaine.cylabacademy.net 31991 playfair.py
+
+FLAG: 97d0b31e01897b5d8c2710ff0cad38ad
