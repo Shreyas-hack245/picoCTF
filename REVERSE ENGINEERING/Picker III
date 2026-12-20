@@ -1,0 +1,8 @@
+Picker III
+
+Can you figure out how this program works to get the flag?
+Connect to the program with netcat:
+$ nc chatelaine.cylabacademy.net 22762
+The program's source code can be downloaded here
+
+FLAG: academy{7h15_15_wh47_w3_g37_w17h_u53r5_1n_ch4rg3_948e866e}
