@@ -1,0 +1,8 @@
+New Vignere
+
+Another slight twist on a classic, see if you can recover the flag. (Wrap with academy{})
+
+new_vignere.py
+ agmggacgndikgmnailajmegicjnoikgikhimajmhgmfekelkgekgindhjegnceka
+
+ FLAG: academy{1c94f49ad4a17a458e4d5b7d17fb1623}
