@@ -1,0 +1,10 @@
+corrupt-key-1
+
+How to fix corrupted key???
+
+Download private.key:
+private.key
+Download msg.enc:
+msg.enc
+
+FLAG: picoCTF{d741543f172970457e6a9aaa890935b8}
