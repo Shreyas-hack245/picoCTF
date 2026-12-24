@@ -1,0 +1,6 @@
+Double DES
+
+I wanted an encryption service that's more secure than regular DES, but not as slow as 3DES... The flag is not in standard format.
+Connect with nc xebec.cylabacademy.net 17759. ddes.py
+
+FLAG: a57148e1efacf40698d706c42cc34f0b
