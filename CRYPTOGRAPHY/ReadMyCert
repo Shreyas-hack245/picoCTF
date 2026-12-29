@@ -1,0 +1,6 @@
+ReadMyCert
+
+How about we take you on an adventure on exploring certificate signing requests
+Take a look at this CSR file here.
+
+FLAG: academy{read_mycert_d5121f1c}
